@@ -1,0 +1,9 @@
+{
+  "name": "prefrontal-planner",
+  "buildCommand": "npm run build",
+  "outputDirectory": ".next",
+  "installCommand": "npm install",
+  "devCommand": "npm run dev",
+  "framework": "nextjs",
+  "nodeVersion": "18"
+}

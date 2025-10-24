@@ -1,0 +1,12 @@
+Prefrontal Planner - A productivity app with tasks, habits, markdown notes, and pomodoro timer.
+
+Features:
+- Guest Mode: Full functionality without authentication
+- Markdown Notes: Editor with slash commands and live preview
+- Habits: GitHub-style heatmap with streak tracking
+- Tasks: Smart management with natural language dates
+- Pomodoro: Focus timer with customizable sessions
+- Import/Export: JSON backup and restore
+- Dark/Light themes with emerald accents
+
+Tech Stack: Next.js 14, TypeScript, Tailwind, Supabase, Clerk, Zustand
